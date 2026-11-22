@@ -211,7 +211,8 @@
     "phase": "Projects",
     "topic": "How my agent grades and improves its own posts",
     "style": "build",
-    "posted": false
+    "posted": true,
+    "posted_on": "2026-11-22"
   },
   {
     "id": 28,

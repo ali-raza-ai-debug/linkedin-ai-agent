@@ -1,0 +1,25 @@
+I built an AI agent that grades its own writing. 
+
+And honestly, watching it critique its own work feels a bit surreal.
+
+Here is how it works simply.
+
+Generative AI models create text based on patterns they learned from reference databases. 
+
+My agent writes a draft, and then I give it a second prompt to act as a strict editor.
+
+It checks its own output for clarity, tone, and flow. 
+
+If it finds a weak spot, it rewrites it on the spot.
+
+Artificial intelligence systems are designed to simulate human learning and problem-solving tasks autonomously. 
+
+By letting the agent review its own mistakes, it gets closer to that goal.
+
+I am still learning how to build better workflows with Python and LLMs. 
+
+Every failed prompt teaches me something new.
+
+Have you ever built a self-correcting AI workflow?
+
+#MachineLearning #ArtificialIntelligence #LLMs #Python #LearningInPublic
