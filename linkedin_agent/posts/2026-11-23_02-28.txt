@@ -1,0 +1,29 @@
+What happens when an AI server gets too busy to answer?
+
+If you do not handle it, your entire application can crash.
+
+As I continue learning about LLMs and building projects in public, I have been looking into how developers keep AI apps running smoothly during traffic spikes.
+
+Here are two key lessons I learned about keeping servers resilient:
+
+1. Retries for quick blips
+When a server returns a rate limit error, the app should not give up immediately. 
+
+Instead, production tools use automatic exponential backoff to wait before trying again. 
+
+For example, Google's Gen AI SDK can automatically retry up to four times, starting with a 1-second delay and capping at 60 seconds.
+
+2. Fallbacks for full outages
+Retries will not help if an entire provider goes down. 
+
+That is where fallback routing comes in. 
+
+Frameworks like LangChain allow you to set up multi-provider chains. If your main OpenAI model hits a limit or fails, the system automatically redirects the query to an Anthropic backup model without crashing your application.
+
+Retries handle brief network issues on the same server, while fallbacks redirect traffic to an entirely different provider.
+
+Building reliable AI systems is just as important as writing good prompts!
+
+How do you handle server retries and fallbacks in your projects?
+
+#MachineLearning #LLMs #ArtificialIntelligence #Python #TechLearning #GenerativeAI

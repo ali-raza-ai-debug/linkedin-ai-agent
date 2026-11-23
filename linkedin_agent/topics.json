@@ -219,6 +219,7 @@
     "phase": "Projects",
     "topic": "Handling busy AI servers with retries and backup models",
     "style": "lesson",
-    "posted": false
+    "posted": true,
+    "posted_on": "2026-11-23"
   }
 ]
