@@ -1,0 +1,22 @@
+Can an AI team create your daily Instagram videos?
+
+I wanted to find out, so I built one for my latest project in my AI learning series. 🤖
+
+Instead of relying on a single AI prompt, I built a structured 5-agent pipeline where each agent has a specific job.
+
+Using frameworks like CrewAI, I assigned distinct roles to the team:
+
+- One conducts trend research and generates SEO keywords
+- Another drafts the video script and copy
+- A third handles the art direction
+- The remaining agents manage the content calendar and post scheduling
+
+They pass tasks to each other step-by-step until the final content is ready. 💡
+
+To make it easy to manage, I linked the pipeline directly to Telegram. This allows me to oversee ideation, check video rendering, and monitor auto-posting right from my phone. 📱
+
+Building this was a great hands-on way to see how multi-agent systems can automate complex workflows end-to-end.
+
+Have you built any AI agent workflows yet? I would love to learn from your experience!
+
+#AIAgents #CrewAI #MachineLearning #Python #BuildInPublic
