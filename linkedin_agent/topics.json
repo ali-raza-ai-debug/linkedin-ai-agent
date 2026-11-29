@@ -221,5 +221,216 @@
     "style": "lesson",
     "posted": true,
     "posted_on": "2026-11-23"
+  },
+  {
+    "id": 29,
+    "phase": "Projects",
+    "topic": "I built a 5-agent AI team that makes my Instagram videos every day",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 30,
+    "phase": "Projects",
+    "topic": "Why one AI isn't enough: adding a Reviewer agent doubled the quality",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 31,
+    "phase": "Projects",
+    "topic": "How my AI Trend Scout finds what students care about each week",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 32,
+    "phase": "Projects",
+    "topic": "Turning Instagram numbers into decisions with an Analyst agent",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 33,
+    "phase": "Automation",
+    "topic": "n8n explained simply: the tool that connects all my apps",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 34,
+    "phase": "Automation",
+    "topic": "My website chatbot saves every lead to Google Sheets automatically",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 35,
+    "phase": "Automation",
+    "topic": "The AI Agent node in n8n: memory, tools and Gemini in one box",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 36,
+    "phase": "Automation",
+    "topic": "Lead scoring: how AI decides who is a hot, warm or cold lead",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 37,
+    "phase": "Automation",
+    "topic": "What I learned running n8n on my laptop with a Cloudflare tunnel",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 38,
+    "phase": "Automation",
+    "topic": "Error workflows: how I know when my automation breaks",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 39,
+    "phase": "RAG & LangGraph",
+    "topic": "RAG explained: how DocuMind answers from your own PDFs with citations",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 40,
+    "phase": "RAG & LangGraph",
+    "topic": "Hybrid search (BM25 + vectors): why it beats plain semantic search",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 41,
+    "phase": "RAG & LangGraph",
+    "topic": "ShopAssist: building an e-commerce support bot with LangGraph",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 42,
+    "phase": "RAG & LangGraph",
+    "topic": "LangGraph state, explained like a cricket scoreboard",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 43,
+    "phase": "RAG & LangGraph",
+    "topic": "The saga pattern: how AI workflows undo steps when something fails",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 44,
+    "phase": "Lessons",
+    "topic": "MVP thinking: why I ship the smallest working version first",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 45,
+    "phase": "Lessons",
+    "topic": "Pain to solution storytelling: how I write content people save",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 46,
+    "phase": "Projects",
+    "topic": "How I make illustrated Reels with Python, FFmpeg and AI voice",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 47,
+    "phase": "Automation",
+    "topic": "Catch-up automation: my robot makes missed videos when my laptop wakes up",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 48,
+    "phase": "Projects",
+    "topic": "Building a 3D AI Office dashboard to show my agents at work",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 49,
+    "phase": "Lessons",
+    "topic": "Prompt engineering for consistent AI characters in videos",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 50,
+    "phase": "Lessons",
+    "topic": "Free AI video tools in 2026: what you really get for $0",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 51,
+    "phase": "Business",
+    "topic": "Choosing a niche as a freelancer: education businesses",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 52,
+    "phase": "Business",
+    "topic": "Talk to 5 customers before you build: The Mom Test",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 53,
+    "phase": "Automation",
+    "topic": "n8n vs Zapier vs Gumloop: which one and when",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 54,
+    "phase": "Business",
+    "topic": "Five tasks every small business should automate first",
+    "style": "explainer",
+    "posted": false
+  },
+  {
+    "id": 55,
+    "phase": "Automation",
+    "topic": "GitHub Actions: running my agents for free in the cloud",
+    "style": "build",
+    "posted": false
+  },
+  {
+    "id": 56,
+    "phase": "Lessons",
+    "topic": "Keeping API keys safe: .env, secrets and what never goes to GitHub",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 57,
+    "phase": "Lessons",
+    "topic": "What 30 days of building AI systems taught me",
+    "style": "lesson",
+    "posted": false
+  },
+  {
+    "id": 58,
+    "phase": "Projects",
+    "topic": "My next project: an AI lead system for study-abroad consultants",
+    "style": "build",
+    "posted": false
   }
+
 ]
