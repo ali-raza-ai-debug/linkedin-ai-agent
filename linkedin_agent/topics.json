@@ -227,7 +227,8 @@
     "phase": "Projects",
     "topic": "I built a 5-agent AI team that makes my Instagram videos every day",
     "style": "build",
-    "posted": false
+    "posted": true,
+    "posted_on": "2026-11-30"
   },
   {
     "id": 30,
@@ -432,5 +433,4 @@
     "style": "build",
     "posted": false
   }
-
 ]

@@ -1,0 +1,25 @@
+I built a 5-agent AI team that creates my Instagram videos every day. 🤖
+
+As part of my project learning series, I wanted to see what multi-agent systems can actually do.
+
+So I decided to build an autonomous content pipeline instead of doing everything manually.
+
+Here is how the agents work together:
+
+One agent writes the script.
+
+Another agent handles image validation and final video rendering. 🎥
+
+Then, another agent manages the end-to-end publishing to social media.
+
+It is incredible to see a single text script turn into a complete video workflow automatically.
+
+I used to think AI was just for answering simple prompts.
+
+Now, watching multiple agents collaborate like a mini media team is opening up so many new possibilities.
+
+I am still tweaking the setup and learning how to make their communication smoother. 💡
+
+Have you experimented with multi-agent AI workflows yet?
+
+#AI #AIAgents #MachineLearning #BuildInPublic #Python #LearningInPublic
