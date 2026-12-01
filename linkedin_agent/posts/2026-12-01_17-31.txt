@@ -1,0 +1,26 @@
+Most people build AI apps with just one model.
+
+I tried adding a second one, and it changed everything.
+
+As part of my learning journey in AI agents,
+I experimented with a simple multi-agent workflow.
+
+Instead of asking one AI to write and finish a task,
+I split the job into two roles:
+A Creator agent and a Reviewer agent.
+
+The Creator generates the initial output.
+Then, the Reviewer scans the content, verifies technical accuracy, and suggests improvements.
+
+It is just like having a study partner check your code before you submit it.
+
+According to recent engineering insights, specialized agents working together allow systems to catch real issues and verify details against authoritative sources much better than a single prompt.
+
+When I tested this approach, having that second set of AI eyes almost doubled the quality of the final result.
+
+Building single AI scripts is fun,
+but orchestrating a team of autonomous agents opens up a whole new level of capability.
+
+Are you building single-agent apps, or have you started exploring multi-agent workflows yet?
+
+#ArtificialIntelligence #MachineLearning #AIAgents #LangChain #LearningInPublic #UniversityOfLahore
