@@ -1,0 +1,21 @@
+Most students use AI just to save time.
+
+But what if AI could also show us what students actually care about each week?
+
+As part of my learning journey in AI agents, I built a simple project called the AI Trend Scout.
+
+Recent studies show that educators are using AI to make daily lessons more interactive and aligned with student interests.
+
+I wanted to see how this works behind the scenes using code.
+
+My little scout scans the web and summarizes what people are talking about in education and tech.
+
+It helps me understand how workflow-first AI applications actually work in real life.
+
+Building this project taught me that the best way to learn Python and AI agents is to solve practical problems.
+
+I am still learning every day, but sharing these steps in public keeps me moving forward.
+
+How are you using AI projects to learn new skills this week?
+
+#MachineLearning #ArtificialIntelligence #Python #AIAgents #LearningInPublic

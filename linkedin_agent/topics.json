@@ -243,7 +243,8 @@
     "phase": "Projects",
     "topic": "How my AI Trend Scout finds what students care about each week",
     "style": "build",
-    "posted": false
+    "posted": true,
+    "posted_on": "2026-12-03"
   },
   {
     "id": 32,
