@@ -1,0 +1,19 @@
+What if your Instagram analytics actually told you what to do next? 📊
+
+Most of the time, looking at social data means staring at graphs and guessing what worked.
+
+As part of my project learning series, I am exploring how to build an Analyst AI agent to fix that.
+
+The main goal is turning raw numbers into clear, actionable decisions.
+
+While researching for this build, I learned that Meta AI for Business already analyzes content and engagement patterns to give strategy recommendations.
+
+AI agents are also helping marketing teams tackle big goals like competitor tracking, sentiment monitoring, and brand safety. 💡
+
+I am using Python and LLMs to build a simple agent workflow that parses performance data and outputs clear next steps instead of plain charts.
+
+Transitioning from core Machine Learning to building AI agents in public has been a huge learning experience for me.
+
+Have you tried using AI agents to make sense of your social media numbers?
+
+#MachineLearning #AIAgents #Python #BuildInPublic #DataAnalytics #LLMs
