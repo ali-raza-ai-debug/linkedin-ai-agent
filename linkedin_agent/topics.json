@@ -259,7 +259,8 @@
     "phase": "Automation",
     "topic": "n8n explained simply: the tool that connects all my apps",
     "style": "explainer",
-    "posted": false
+    "posted": true,
+    "posted_on": "2026-12-05"
   },
   {
     "id": 34,
